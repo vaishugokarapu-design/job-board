@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StyleHire - Clothing Job Board</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .jobs {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .job-cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>👗 StyleHire</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Jobs</a>
+        <a href="#">Companies</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Find Your Dream Job in Fashion Industry</h1>
+    <p>Connecting Designers, Stylists & Brands</p>
+    <button>Browse Jobs</button>
+</section>
+
+<section class="jobs">
+    <h2>Latest Job Openings</h2>
+
+    <div class="job-cards">
+        <div class="card">
+            <h3>Fashion Designer</h3>
+            <p>Location: Mumbai</p>
+            <p>Experience: 2+ Years</p>
+        </div>
+
+        <div class="card">
+            <h3>Fashion Stylist</h3>
+            <p>Location: Delhi</p>
+            <p>Experience: 1+ Year</p>
+        </div>
+
+        <div class="card">
+            <h3>Merchandiser</h3>
+            <p>Location: Bangalore</p>
+            <p>Experience: 3+ Years</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 StyleHire | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
